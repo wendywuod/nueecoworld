@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wendy Wu｜企業組織發展顧問</title>
+  <meta name="description" content="Wendy Wu 吳卯瑜｜綠波良懇國際有限公司創辦人｜企業組織發展顧問｜協助企業打造高韌性、高績效、高幸福感組織。" />
+
+  <style>
+    :root{
+      --green:#173f32;
+      --green-2:#2d5a45;
+      --cream:#f7f1e6;
+      --gold:#b99555;
+      --text:#24332c;
+      --white:#ffffff;
+    }
+
+    *{
+      box-sizing:border-box;
+      margin:0;
+      padding:0;
+    }
+
+    html{
+      scroll-behavior:smooth;
+    }
+
+    body{
+      font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;
+      background:var(--cream);
+      color:var(--text);
+      line-height:1.8;
+    }
+
+    a{
+      color:inherit;
+      text-decoration:none;
+    }
+
+    .container{
+      width:min(1120px, 90%);
+      margin:auto;
+    }
+
+    nav{
+      position:sticky;
+      top:0;
+      z-index:20;
+      background:rgba(247,241,230,.94);
+      backdrop-filter:blur(10px);
+      border-bottom:1px solid rgba(185,149,85,.25);
+    }
+
+    .nav-inner{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      padding:14px 0;
+      gap:24px;
+    }
+
+    .brand{
+      font-weight:700;
+      color:var(--green);
+      letter-spacing:.08em;
+    }
+
+    .nav-links{
+      display:flex;
+      gap:20px;
+      font-size:14px;
+      flex-wrap:wrap;
+      justify-content:flex-end;
+    }
+
+    .hero{
+      min-height:78vh;
+      display:flex;
+      align-items:center;
+      background:
+        radial-gradient(circle at top right, rgba(185,149,85,.13), transparent 28%),
+        linear-gradient(135deg, #fbf7ef 0%, #f4ebdc 100%);
+      border-bottom:1px solid rgba(185,149,85,.25);
+    }
+
+    .hero-grid{
+      display:grid;
+      grid-template-columns:1.25fr .75fr;
+      gap:56px;
+      align-items:center;
+      padding:80px 0;
+    }
+
+    .eyebrow{
+      color:var(--gold);
+      font-weight:700;
+      letter-spacing:.16em;
+      margin-bottom:14px;
+    }
+
+    h1{
+      font-size:clamp(42px,6vw,72px);
+      color:var(--green);
+      line-height:1.15;
+      margin-bottom:14px;
+    }
+
+    .english-name{
+      font-family:Georgia,serif;
+      font-size:clamp(32px,4vw,48px);
+      color:var(--gold);
+      font-style:italic;
+      margin-bottom:18px;
+    }
+
+    .hero-title{
+      font-size:24px;
+      color:var(--green);
+      font-weight:700;
+      margin-bottom:24px;
+    }
+
+    .hero-copy{
+      font-size:20px;
+      margin-bottom:30px;
+      max-width:700px;
+    }
+
+    .btns{
+      display:flex;
+      gap:14px;
+      flex-wrap:wrap;
+    }
+
+    .btn{
+      display:inline-block;
+      padding:13px 22px;
+      border-radius:999px;
+      border:1px solid var(--green);
+      transition:.2s;
+      font-weight:700;
+    }
+
+    .btn.primary{
+      background:var(--green);
+      color:white;
+    }
+
+    .btn:hover{
+      transform:translateY(-2px);
+    }
+
+    .hero-card{
+      background:rgba(255,255,255,.65);
+      border:1px solid rgba(185,149,85,.35);
+      border-radius:28px;
+      padding:34px;
+      box-shadow:0 20px 50px rgba(23,63,50,.08);
+    }
+
+    .hero-card h3{
+      color:var(--green);
+      margin-bottom:18px;
+      font-size:24px;
+    }
+
+    section{
+      padding:88px 0;
+    }
+
+    .section-title{
+      font-size:36px;
+      color:var(--green);
+      margin-bottom:14px;
+    }
+
+    .section-sub{
+      color:#6b766f;
+      margin-bottom:42px;
+      max-width:760px;
+    }
+
+    .cards{
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:22px;
+    }
+
+    .card{
+      background:white;
+      border-radius:20px;
+      padding:28px;
+      border:1px solid rgba(185,149,85,.22);
+      box-shadow:0 10px 35px rgba(23,63,50,.05);
+    }
+
+    .card h3{
+      color:var(--green);
+      margin-bottom:12px;
+      font-size:21px;
+    }
+
+    .dark{
+      background:var(--green);
+      color:white;
+    }
+
+    .dark .section-title{
+      color:white;
+    }
+
+    .mission{
+      text-align:center;
+      max-width:900px;
+      margin:auto;
+    }
+
+    .mission p{
+      font-size:clamp(24px,3vw,36px);
+      line-height:1.7;
+      margin:12px 0;
+    }
+
+    .tool-grid{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:40px;
+      align-items:center;
+    }
+
+    .tool-box{
+      background:white;
+      border-radius:24px;
+      padding:34px;
+      border:1px solid rgba(185,149,85,.25);
+    }
+
+    .contact{
+      background:#efe5d6;
+    }
+
+    .contact-grid{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:38px;
+    }
+
+    .contact-item{
+      margin:10px 0;
+    }
+
+    footer{
+      background:#102f25;
+      color:white;
+      text-align:center;
+      padding:26px 16px;
+      font-size:14px;
+    }
+
+    @media (max-width:820px){
+      .hero-grid,
+      .cards,
+      .tool-grid,
+      .contact-grid{
+        grid-template-columns:1fr;
+      }
+
+      .hero{
+        min-height:auto;
+      }
+
+      .nav-inner{
+        align-items:flex-start;
+        flex-direction:column;
+      }
+
+      .nav-links{
+        justify-content:flex-start;
+        gap:12px;
+      }
+
+      section{
+        padding:64px 0;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<nav>
+  <div class="container nav-inner">
+    <div class="brand">Nue Eco World Co., Ltd.</div>
+    <div class="nav-links">
+      <a href="#about">關於 Wendy</a>
+      <a href="#services">顧問服務</a>
+      <a href="#tool">花波數易系統</a>
+      <a href="#mission">品牌使命</a>
+      <a href="#contact">聯絡我們</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="container hero-grid">
+    <div>
+      <div class="eyebrow">CORPORATE WELLBEING & ORGANIZATIONAL DEVELOPMENT</div>
+
+      <h1>吳卯瑜 <span style="font-size:.48em;">（吳函家）</span></h1>
+
+      <div class="english-name">Wendy Wu</div>
+
+      <div class="hero-title">
+        企業組織發展顧問｜身心靈整合
+      </div>
+
+      <div class="hero-copy">
+        認識自己，啟動改變。<br>
+        成就人才，成就企業。<br>
+        共創高韌性、高績效、高幸福感的組織。
+      </div>
+
+      <div class="btns">
+        <a class="btn primary" href="#services">了解顧問服務</a>
+        <a class="btn" href="#contact">聯絡 Wendy</a>
+      </div>
+    </div>
+
+    <div class="hero-card">
+      <h3>綠波良懇國際有限公司</h3>
+      <p><strong>Nue Eco World Co., Ltd.</strong></p>
+      <br>
+      <p>
+        以人為核心，整合組織發展、人才培育與身心整合方法，
+        協助企業從「個人的覺察」走向「團隊的共識」，
+        進而形成可持續成長的組織文化。
+      </p>
+    </div>
+  </div>
+</header>
+
+<section id="about">
+  <div class="container">
+    <h2 class="section-title">關於 Wendy</h2>
+    <p class="section-sub">
+      從人的理解出發，連結人才發展、團隊合作與企業組織成長。
+    </p>
+
+    <div class="cards">
+      <div class="card">
+        <h3>企業組織發展顧問</h3>
+        <p>
+          協助企業看見人才與組織的核心問題，
+          建立更有韌性、更具合作力的團隊文化。
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>綠波良懇國際有限公司</h3>
+        <p>
+          創辦人。以良善、真誠與共創為品牌精神，
+          推動人才與組織的永續發展。
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>花波數易系統</h3>
+        <p>
+          創始人。整合數字、花波與身心能量覺察，
+          作為人才自我理解與成長的專業工具。
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="services" style="background:#f1e9dc;">
+  <div class="container">
+    <h2 class="section-title">企業顧問服務</h2>
+    <p class="section-sub">
+      從人才到團隊，從主管到組織，協助企業建立真正能持續成長的內在動能。
+    </p>
+
+    <div class="cards">
+      <div class="card">
+        <h3>組織發展</h3>
+        <p>企業文化、組織共識、角色定位與團隊協作。</p>
+      </div>
+
+      <div class="card">
+        <h3>主管領導力</h3>
+        <p>提升主管自我覺察、溝通力、帶人能力與領導韌性。</p>
+      </div>
+
+      <div class="card">
+        <h3>人才發展</h3>
+        <p>探索人才特質、優勢與發展潛能，提升投入感與適才適所。</p>
+      </div>
+
+      <div class="card">
+        <h3>團隊溝通</h3>
+        <p>改善跨部門溝通、理解差異、降低摩擦並建立信任。</p>
+      </div>
+
+      <div class="card">
+        <h3>企業身心整合</h3>
+        <p>協助員工與主管提升壓力調適、情緒韌性與自我管理。</p>
+      </div>
+
+      <div class="card">
+        <h3>企業課程與工作坊</h3>
+        <p>依企業需求設計講座、主管課程、團隊工作坊與顧問方案。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="tool">
+  <div class="container tool-grid">
+    <div>
+      <div class="eyebrow">PROFESSIONAL TOOL</div>
+      <h2 class="section-title">花波數易系統</h2>
+
+      <p>
+        Flower Resonance & Numerology
+      </p>
+      <br>
+
+      <p>
+        花波數易系統是 Wendy 所發展的專業輔助方法，
+        透過數字特質、自我覺察與身心整合，
+        協助個人理解自己、看見差異、發揮優勢，
+        並將這份理解帶回工作與團隊關係之中。
+      </p>
+    </div>
+
+    <div class="tool-box">
+      <h3 style="color:var(--green);margin-bottom:16px;">
+        數字 × 花波 × 能量
+      </h3>
+
+      <p>
+        探索自我｜理解差異｜平衡能量｜綻放潛能
+      </p>
+      <br>
+
+      <p>
+        在企業應用上，可作為人才理解、溝通、
+        團隊互動與領導覺察的輔助工具。
+      </p>
+    </div>
+  </div>
+</section>
+
+<section id="mission" class="dark">
+  <div class="container mission">
+    <div class="eyebrow">OUR MISSION</div>
+    <h2 class="section-title">我們的使命</h2>
+
+    <p>認識自己，啟動改變。</p>
+    <p>成就人才，成就企業。</p>
+    <p>共創高韌性、高績效、高幸福感的組織。</p>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="container">
+    <h2 class="section-title">聯絡 Wendy</h2>
+    <p class="section-sub">
+      歡迎企業、組織、人資與培訓單位洽詢顧問服務、企業課程與合作。
+    </p>
+
+    <div class="contact-grid">
+      <div>
+        <div class="contact-item">
+          <strong>吳卯瑜（吳函家）｜Wendy Wu</strong>
+        </div>
+
+        <div class="contact-item">
+          企業組織發展顧問（身心靈整合）
+        </div>
+
+        <div class="contact-item">
+          綠波良懇國際有限公司 創辦人
+        </div>
+      </div>
+
+      <div>
+        <div class="contact-item">
+          📞 0932-031-870
+        </div>
+
+        <div class="contact-item">
+          ✉️
+          <a href="mailto:wendy.wu.od@gmail.com">
+            wendy.wu.od@gmail.com
+          </a>
+        </div>
+
+        <div class="contact-item">
+          📍 236 新北市土城區廣興里學府路一段48號
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  © 2026 Nue Eco World Co., Ltd.｜Corporate Wellbeing & Organizational Development
+</footer>
+
+</body>
+</html>
